@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Two Pointers
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -45,4 +48,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
