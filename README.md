@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0231-power-of-two](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 | [0693-binary-number-with-alternating-bits](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0693-binary-number-with-alternating-bits) |
 ## Divide and Conquer
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
@@ -73,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0169-majority-element) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
