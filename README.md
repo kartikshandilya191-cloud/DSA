@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0231-power-of-two](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 | [0693-binary-number-with-alternating-bits](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0693-binary-number-with-alternating-bits) |
 ## Divide and Conquer
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0169-majority-element) |
+| [0260-single-number-iii](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
