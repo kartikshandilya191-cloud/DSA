@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0169-majority-element) |
 | [0260-single-number-iii](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0283-move-zeroes) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
