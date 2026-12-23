@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0169-majority-element) |
+| [0238-product-of-array-except-self](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0283-move-zeroes) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0724-find-pivot-index) |
 ## Memoization
 |  |
