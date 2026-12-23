@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Queue
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
 | ------- |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -125,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0724-find-pivot-index) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
