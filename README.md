@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0283-move-zeroes) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0704-binary-search](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0724-find-pivot-index) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
 | ------- |
