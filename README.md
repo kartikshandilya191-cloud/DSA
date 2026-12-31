@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0724-find-pivot-index) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartikshandilya191-cloud/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1848-minimum-distance-to-the-target-element](https://github.com/kartikshandilya191-cloud/DSA/tree/master/1848-minimum-distance-to-the-target-element) |
 ## Two Pointers
 |  |
 | ------- |
